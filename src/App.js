@@ -22,8 +22,8 @@ function Header() {
           <div className="container header-container">
             <div className="header-left">
               <div className="logo-wrapper">
-                <img src={logoImg} alt="PheeJ Studio" className="logo-img" />
-                <span className="studio-name">PheeJ Studio</span>
+                <img src={logoImg} alt="PheeJ" className="logo-img" />
+                <span className="studio-name">PheeJ</span>
               </div>
             </div>
             {!isPolicyPage && (
@@ -62,11 +62,11 @@ function HomePage() {
       <section id="about" className="section about">
         <div className="container about-row">
           <div className="about-text-container">
-            <h2 className="highlight-title">PheeJ Studio – Welcome Aboard</h2>
-            <p className="about-text">PheeJ Studio is a creative mobile game studio dedicated to building fun, engaging, and accessible experiences for everyone. We blend imagination and simplicity to create games that are easy to play — yet irresistibly addictive. Our mission is to spark joy in everyday life through intuitive gameplay, charming art, and satisfying progression. Every game we craft is designed with players at heart — delivering smooth performance, delightful interactions, and a lasting sense of fun that keeps you coming back for more.</p>
+            <h2 className="highlight-title">PheeJ – Welcome Aboard</h2>
+            <p className="about-text">PheeJ is a creative mobile app and game studio dedicated to building fun, engaging, and accessible experiences for everyone. We blend imagination and simplicity to create apps and games that are easy to enjoy — yet irresistibly engaging. Our mission is to spark joy in everyday life through intuitive design, charming art, and smooth performance. Every product we craft is designed with users at heart — delivering delightful interactions and lasting enjoyment.</p>
           </div>
           <div className="about-img-container">
-            <img src={imgMkj} alt="About PheeJ Studio" className="about-img" />
+            <img src={imgMkj} alt="About PheeJ" className="about-img" />
           </div>
         </div>
       </section>
@@ -139,7 +139,7 @@ function HomePage() {
         <div className="container text-center">
           <h2>Contact Us</h2>
           <p>
-            Developer: <strong>NGUYỄN VIỆT CƯỜNG (PheeJ Studio)</strong><br />
+            Developer: <strong>PheeJ</strong> (NGUYỄN VIỆT CƯỜNG)<br />
             If you have any questions about our apps or <a href="/policy">Privacy Policy</a>, or need support, please contact us at:<br />
             <a href="mailto:vietcuongnguyen0112@gmail.com">vietcuongnguyen0112@gmail.com</a><br />
             <span style={{ display: 'inline-block', marginTop: '10px' }}></span>
@@ -161,7 +161,7 @@ function App() {
         </Routes>
         <footer className="footer">
           <div className="container text-center">
-            <p>&copy; {new Date().getFullYear()} NGUYỄN VIỆT CƯỜNG (PheeJ Studio). All rights reserved. | <a href="/policy" style={{ color: '#FFA029' }}>Privacy Policy</a></p>
+            <p>&copy; {new Date().getFullYear()} PheeJ (NGUYỄN VIỆT CƯỜNG). All rights reserved. | <a href="/policy" style={{ color: '#FFA029' }}>Privacy Policy</a></p>
           </div>
         </footer>
       </div>

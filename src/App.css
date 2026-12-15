@@ -386,6 +386,28 @@ game-card img {
   color: #FFA029;
 }
 
+/* Policy Page Fallback (Local Dev) */
+.policy-page {
+  max-width: 900px;
+  margin: 32px auto 48px;
+  padding: 36px 32px;
+  line-height: 1.7;
+  color: #222;
+}
+
+.policy-page .entity-box {
+  background: #fff9f0;
+  border: 1px solid #ffd8a8;
+  border-left: 4px solid #FFA029;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin: 24px 0 32px;
+}
+
+.policy-page a {
+  color: #e08210;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .mission-title, .highlight-title {

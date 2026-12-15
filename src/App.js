@@ -29,7 +29,7 @@ function Header() {
             {!isPolicyPage && (
               <nav className="nav">
                 <Link to="/" className="nav-link">HOME</Link>
-                <Link to="/policy" className="nav-link">POLICY</Link>
+                <a href="/policy" className="nav-link">POLICY</a>
                 <a href="#contact" className="nav-link">CONTACT</a>
               </nav>
             )}
@@ -66,7 +66,7 @@ function HomePage() {
             <p className="about-text">PheeJ Studio is a creative mobile game studio dedicated to building fun, engaging, and accessible experiences for everyone. We blend imagination and simplicity to create games that are easy to play — yet irresistibly addictive. Our mission is to spark joy in everyday life through intuitive gameplay, charming art, and satisfying progression. Every game we craft is designed with players at heart — delivering smooth performance, delightful interactions, and a lasting sense of fun that keeps you coming back for more.</p>
           </div>
           <div className="about-img-container">
-            <img src={imgMkj} alt="About MKJ Studio" className="about-img" />
+            <img src={imgMkj} alt="About PheeJ Studio" className="about-img" />
           </div>
         </div>
       </section>
@@ -117,7 +117,7 @@ function HomePage() {
 
       <section id="games" className="section games">
         <div className="container">
-          <h2 className="text-center">Productivity Tools</h2>
+          <h2 className="text-center">Our Apps &amp; Games</h2>
           <div className="game-grid">
             {apps.map((game, index) => (
               <div key={index} className="game-card">
@@ -126,7 +126,7 @@ function HomePage() {
                   <h3>{game.name}</h3>
                   <a href={game.link} target="_blank" rel="noopener noreferrer" className="btn btn-google-play">
                     <img src={googlePlayIcon} alt="Google Play" className="google-play-icon" />
-                    Get on App Store
+                    Get on Google Play
                   </a>
                 </div>
               </div>
@@ -139,8 +139,9 @@ function HomePage() {
         <div className="container text-center">
           <h2>Contact Us</h2>
           <p>
-            If you have any questions about this Privacy Policy, request support, please contact us at:<br />
-            <a href="mailto: vietcuongnguyen0112@gmail.com"> vietcuongnguyen0112@gmail.com</a><br />
+            Developer: <strong>NGUYỄN VIỆT CƯỜNG (PheeJ Studio)</strong><br />
+            If you have any questions about our apps or <a href="/policy">Privacy Policy</a>, or need support, please contact us at:<br />
+            <a href="mailto:vietcuongnguyen0112@gmail.com">vietcuongnguyen0112@gmail.com</a><br />
             <span style={{ display: 'inline-block', marginTop: '10px' }}></span>
           </p>
         </div>
@@ -160,7 +161,7 @@ function App() {
         </Routes>
         <footer className="footer">
           <div className="container text-center">
-            <p>&copy; {new Date().getFullYear()} PheeJ Studio. All rights reserved.</p>
+            <p>&copy; {new Date().getFullYear()} NGUYỄN VIỆT CƯỜNG (PheeJ Studio). All rights reserved. | <a href="/policy" style={{ color: '#FFA029' }}>Privacy Policy</a></p>
           </div>
         </footer>
       </div>
